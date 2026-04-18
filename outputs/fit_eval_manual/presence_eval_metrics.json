@@ -1,0 +1,18 @@
+{
+  "video_name": "DJI_0561.MP4",
+  "strategy": "always",
+  "class_ids": [
+    18
+  ],
+  "metrics": {
+    "mae": 14.309428215026855,
+    "rmse": 17.156967163085938,
+    "mape": 54872.80859375,
+    "presence_precision": 0.9989249238487726,
+    "presence_recall": 0.6458526413345691,
+    "presence_f1": 0.7844930697248997,
+    "fn_presence_rate": 0.35414735866543096,
+    "mean_trigger_delay_frames": 0.0,
+    "aligned_frames": 10946
+  }
+}

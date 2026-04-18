@@ -1,0 +1,38 @@
+﻿video_path: ""
+output_dir: "outputs/run"
+
+presence:
+  diff_threshold: 0.005
+  alpha: 0.7
+  enter_threshold: 0.55
+  exit_threshold: 0.45
+  enter_frames: 2
+  exit_frames: 5
+  classifier_ckpt: ""
+  device: "auto"
+
+detectors:
+  sparse:
+    type: "yolo"
+    model: "yolov8s.pt"
+    conf: 0.25
+    imgsz: 1280
+    class_ids: []
+    device: "auto"
+  dense:
+    type: "yolo"
+    model: "yolov8s.pt"
+    conf: 0.15
+    imgsz: 1536
+    class_ids: []
+    device: "auto"
+
+scheduler:
+  density_threshold_obj_per_mp: 120
+
+tracking:
+  iou_threshold: 0.3
+  max_missed: 10
+
+baselines:
+  stride: 5
